@@ -25,9 +25,13 @@
 .mark i{position:absolute;left:-19px;top:-19px;width:38px;height:38px;border:3px solid #fff;border-radius:50%;background:rgba(179,32,74,.35)}
 .mark b{position:absolute;left:28px;top:-16px;background:#fff;color:#8E1638;border-radius:.4rem;padding:.05rem .55rem;font-size:1.05rem}
 .side{position:absolute;left:68%;bottom:5%;transform:translateX(-50%);font-weight:700;opacity:0}
-.scroll{position:absolute;left:50%;bottom:2rem;transform:translateX(-50%);color:#FBE3EA;font-size:1rem;display:grid;justify-items:center;gap:.5rem}
-.scroll:after{content:"";width:2px;height:2.4rem;background:#fff;transform-origin:top;animation:dr 2s ease-in-out infinite}
-@keyframes dr{0%{transform:scaleY(0)}55%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+.scroll{position:absolute;left:50%;bottom:1.6rem;transform:translateX(-50%);color:#fff;font-weight:700;font-size:1rem;display:grid;justify-items:center;gap:.45rem;text-shadow:0 0 12px #ff8cab}
+.scroll i{width:28px;height:44px;border:2.5px solid #fff;border-radius:14px;position:relative;box-shadow:0 0 18px rgba(255,140,170,.8);animation:bl 1.6s ease-in-out infinite}
+.scroll i:before{content:"";position:absolute;left:50%;top:8px;width:5px;height:9px;margin-left:-2.5px;border-radius:3px;background:#fff;animation:wh 1.6s ease-in-out infinite}
+.scroll b{width:12px;height:12px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg);margin-top:-.3rem;animation:ar 1.6s ease-in-out infinite,bl 1.6s ease-in-out infinite}
+@keyframes bl{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes wh{0%{transform:translateY(0);opacity:1}70%{transform:translateY(14px);opacity:0}100%{opacity:0}}
+@keyframes ar{0%,100%{transform:translateY(-4px) rotate(45deg)}50%{transform:translateY(4px) rotate(45deg)}}
 .persp{position:absolute;left:68%;top:50%;perspective:1100px;opacity:0}
 .phone{position:absolute;height:min(72vh,620px);aspect-ratio:9/18.5;transform:translate(-50%,-50%);border-radius:2.4rem;background:#0D0207;border:7px solid #0D0207;box-shadow:0 0 0 2px #C8788F,0 0 90px rgba(255,92,134,.4);overflow:hidden;will-change:transform}
 .phone svg{position:absolute;inset:0;width:100%;height:100%}
@@ -44,7 +48,7 @@
 .stage:after{background:linear-gradient(transparent 46%,#1C0410 72%)}
 .persp,.side{left:50%}.persp{top:32%}.phone{height:46vh;border-radius:1.6rem;border-width:5px}
 .side{bottom:44%}
-.scroll{display:none}
+.scroll{bottom:auto;top:35%;left:auto;right:1rem;transform:none;font-size:.85rem}
 .phone .tag{bottom:.5rem;font-size:.85rem}.phone .tag.l{left:.4rem}.phone .tag.r{right:.4rem}
 .phone .ok{top:.6rem;font-size:.85rem}
 }
